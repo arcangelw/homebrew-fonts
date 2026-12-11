@@ -1,0 +1,17 @@
+{
+  "personal-cjk-mono": {
+    "family": "Personal CJK Mono",
+    "postscript_prefix": "PersonalCJKMono",
+    "latin": "jetbrains-mono",
+    "cjk": "noto-sans-sc",
+    "cjk_font": "NotoSansSC.ttf",
+    "cjk_ranges": [
+      [11904, 40959],
+      [63744, 64255],
+      [65040, 65055],
+      [65072, 65103],
+      [65280, 65519],
+      [131072, 205743]
+    ]
+  }
+}
